@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 8 of BAE305 Spring 2025
 # Lab 8– There’s an App for That: App Development
 * By: Abbie Davidson, Jilly Fortwengler, and Natalie Willett
-*April 2nd, 2025
+* April 2nd, 2025
 
 # Introduction
 
