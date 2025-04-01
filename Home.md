@@ -292,13 +292,13 @@ void parseData() {      // split the data into its parts
 For the second part of the lab, we created an app that controlled our car. To do this, we used MIT App Inventor’s drag and drop coding website. Our strategy was to allow the user to first select the direction (forward, backward, right, or left), then select one of three speeds (slow, medium, or fast). These options were coded as buttons. Pictures of the code we developed is shown in figures ___ and ____. A picture of our user interface is shown in figure ___.
 
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab8/blob/main/App1.png">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/App1.png">
 </p>
 <p align="center">
   <em>Figure X: First Part of App Build</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab8/blob/main/App2.png">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/App2.png">
 </p>
 <p align="center">
   <em>Figure X: Second Part of App Build</em>
@@ -343,7 +343,7 @@ To verify the robot moved with our base code, we tested commands including all f
 
 To test our completed app, we connected the battery pack to the arduino and the Arduino cord to his phone. He scanned a QR code and downloaded our app to his phone, allowing him to test our app. The image below shows this testing process. 
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Testing.jpg">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/Testing.jpg">
 </p>
 <p align="center">
   <em>Figure X: Image of the Testing Process</em>
