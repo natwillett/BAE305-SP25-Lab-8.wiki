@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 8 of BAE305 Spring 2025
 # Lab 8– There’s an App for That: App Development
 * By: Abbie Davidson, Jilly Fortwengler, and Natalie Willett
-April 2nd, 2025
+*April 2nd, 2025
 
 # Introduction
 
@@ -23,6 +23,7 @@ From our SparkFun Inventor’s kit:
 ## Assembly Procedures
 
 **Part 1**
+
 To begin the lab, we rebuilt our circuit from lab 6. The diagram for the circuit is shown in figure _____. What we built is shown in figure ____. We ran the code from ______ to control the circuit. The code is shown below figures _____ and _____.
 
 
@@ -287,14 +288,17 @@ void parseData() {      // split the data into its parts
 
 
 **Part 2**
+
 For the second part of the lab, we created an app that controlled our car. To do this, we used MIT App Inventor’s drag and drop coding website. Our strategy was to allow the user to first select the direction (forward, backward, right, or left), then select one of three speeds (slow, medium, or fast). These options were coded as buttons. Pictures of the code we developed is shown in figures ___ and ____. A picture of our user interface is shown in figure ___.
 
 
 **Part 3**
+
 For part 3, we modified our app and the hardware of our circuit to include bluetooth controls. First, we added a HC-05 Bluetooth UART Module to our circuit. The diagram for the new circuit is shown in figure _____. Our altered build is shown in figure _____. Next, we took code from Dr. Jarro’s repository and modified it to _________. The modified code is shown below in Test Results. 
 
 
 ## Test Equipment
+
 - A computer running Arduino IDE
 - Chrome browser
 - A smartphone running an Android OS with the MIT AI2 Companion app installed
@@ -302,29 +306,35 @@ For part 3, we modified our app and the hardware of our circuit to include bluet
 ## Test Procedures
 
 **Part 1**
+
 To verify that our circuit from Lab 6 still worked, we input commands such as “f 2,” which would tell our motors to turn forward at medium speed. We had SOME ISSUES (BE MORE SPECIFIC LATER)  with our original code, so we ended up downloading Dr. Jarro’s code (located https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/RobotSerialRC_BLU_Complete.ino ). His code worked by inputting a direction followed by speed. For example, “f 250” would tell the motor to move forward at a speed of 250. The motor works by reading speeds from __________. 
 
 
 We wanted to determine the minimum speed to move our car on its own. We first tried to do this with our own code by altering the variable that stored the slow speed. We started low (speed = 10), then gradually increased the value until we got our car to move on its own. Then our code began to have issues with _________. When we started testing speeds with Dr. Jarro’s code that was stored in his repository, we followed the same procedure, except we would input speeds directly into the serial monitor. We determined that the minimum speed to move our car without any human touch was approximately 76. This is different from our previous lab, whose minimum ______.
 
 **Part 2**
+
 To test the app we developed with the MIT APP inventor, we would first download the app on an Android device. Then, we would input commands and observe the behavior of the circuit _____.
 
 
 **Part 3**
+
 We ran out of time to test the circuit that utilized a Bluetooth connection; however, if we were to test it, we would have first ________. Then, 
 
 
 # Test Results
 
 **Part 1**
+
 To verify the robot moved with our base code, we tested commands including all four different directions and all three speeds. To test the minimum speed, we altered the speed defined by the slow variable. We changed it lower and lower until the car was no longer able to move itself forward with the speed imputed for the slow variable. We found the minimum speed to move the complete car to be 72.
 
 **Part 2**
+
 To test our completed app, we connected the battery pack to the arduino and the Arduino cord to his phone. He scanned a QR code and downloaded our app to his phone, allowing him to test our app. Figure X shown below shows this testing process. 
 
 
 **Part 3**
+
 Unfortunately, due to time constraints, we were unable to complete this portion of the lab. This portion would have altered our app so we could connect the phone to the robot through bluetooth serial communications. The code we have modified for this is shown below. 
 
 ```cpp
@@ -595,7 +605,9 @@ void parseData() {      // split the data into its parts
 # Discussion
 
 In this lab we learned a simple method for creating a program or “app” for mobile devices. This method included the MIT app inventor, where we created an intuitive interface that allowed us to send directional commands to the robot via serial communication. We included buttons to control forward, backward, left, and right movement at multiple speeds, and we verified that these commands could reach the robot through a direct USB connection.
+
 We started this lab by assembling and testing the robot to ensure it responded to commands sent from the Arduino serial monitor. This helped us confirm that our circuit and code was functioning as expected. In this portion of the lab, we also found the minimum speed that will move the complete car. In lab 6, we tested and found what the minimum speed was to move just the motors, which was 26. Now, to move the complete car, we found the minimum speed to be 72. This change is due to the added load of the full assembly. The wheels, battery pack, sensors, etc. add to the total weight of the car, the inertia, and friction of the full car, and it has to overcome increased static friction from rest. The motor driver also has a small voltage drop, combined with resistance in wires, leading to the actual voltage reaching the motors to be lower than expected. The weight of the complete robot amplifies this, requiring higher input speeds to compensate. 
+
 After this portion of the lab, we started to design the app interface with buttons and labels, added the serial communication component, and used blocks to send commands from the phone to the Arduino. We used the ```.WriteSerial``` function to transmit commands, and verified the robot’s movement. 
 Due to time constraints, we were unable to complete part 3, which would have transitioned our system from USB-based communication to bluetooth. While we didn’t implement the bluetooth functionality, Part 1 and 2 of the lab gave us a good understanding of how apps interact with embedded systems using serial communication.
 
