@@ -27,6 +27,8 @@ From our SparkFun Inventor’s kit:
 To begin the lab, we rebuilt our circuit from lab 6. The diagram for the circuit is shown in figure _____. What we built is shown in figure ____. We ran the code from ______ to control the circuit. The code is shown below figures _____ and _____.
 
 
+
+
 ```cpp
 /*
   SparkFun Inventor’s Kit
