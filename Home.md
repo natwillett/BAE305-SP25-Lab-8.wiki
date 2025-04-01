@@ -26,8 +26,11 @@ From our SparkFun Inventor’s kit:
 
 To begin the lab, we rebuilt our circuit from lab 6. The diagram for the circuit is shown in figure _____. What we built is shown in figure ____. We ran the code from ______ to control the circuit. The code is shown below figures _____ and _____.
 
-![](https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/circuit.jpg)
-
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/circuit.jpg">
+</p>
+<p align="center">
+  <em>Figure X: Picture of Circuit ____</em>
 
 ```cpp
 /*
@@ -310,6 +313,11 @@ For the second part of the lab, we created an app that controlled our car. To do
 
 For part 3, we modified our app and the hardware of our circuit to include bluetooth controls. First, we added a HC-05 Bluetooth UART Module to our circuit. The diagram for the new circuit is shown in figure _____. Our altered build is shown in figure _____. Next, we took code from Dr. Jarro’s repository and modified it to _________. The modified code is shown below in Test Results. 
 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/bluetoothcircuit.png">
+</p>
+<p align="center">
+  <em>Figure X: Picture of Circuit with Bluetooth Control</em>
 
 ## Test Equipment
 
