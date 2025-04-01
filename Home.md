@@ -303,6 +303,7 @@ For the second part of the lab, we created an app that controlled our car. To do
 <p align="center">
   <em>Figure X: Second Part of App Build</em>
 </p>
+
 **Part 3**
 
 For part 3, we modified our app and the hardware of our circuit to include bluetooth controls. First, we added a HC-05 Bluetooth UART Module to our circuit. The diagram for the new circuit is shown in figure _____. Our altered build is shown in figure _____. Next, we took code from Dr. Jarro’s repository and modified it to _________. The modified code is shown below in Test Results. 
