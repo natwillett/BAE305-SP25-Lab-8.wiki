@@ -330,8 +330,13 @@ To verify the robot moved with our base code, we tested commands including all f
 
 **Part 2**
 
-To test our completed app, we connected the battery pack to the arduino and the Arduino cord to his phone. He scanned a QR code and downloaded our app to his phone, allowing him to test our app. Figure X shown below shows this testing process. 
-
+To test our completed app, we connected the battery pack to the arduino and the Arduino cord to his phone. He scanned a QR code and downloaded our app to his phone, allowing him to test our app. The image below shows this testing process. 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab3/blob/main/Testing.png">
+</p>
+<p align="center">
+  <em>Figure X: Image of the Testing Process</em>
+</p>
 
 **Part 3**
 
