@@ -326,6 +326,13 @@ For the second part of the lab, we created an app that controlled our car. To do
 
 For part 3, we began to modify our app and the hardware of our circuit to include bluetooth controls. We did not finish this part of the lab, but we did adjust our hardware and some of the code. First, we added a HC-05 Bluetooth UART Module to our circuit. The diagram for the new circuit is shown in figure _____. Our altered build is shown in figure _____. Next, we took code from Dr. Jarro’s repository and modified it to _________. The modified code is shown below in Test Results. 
 
+
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/CircuitDiagram2.png">
+</p>
+<p align="center">
+  <em>Figure 2: Picture of Circuit ________</em>
+
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/bluetoothcircuit.jpg">
 </p>
