@@ -308,6 +308,13 @@ For the second part of the lab, we created an app that controlled our car. To do
 <p align="center">
   <em>Figure X: Second Part of App Build</em>
 </p>
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/GUI.png">
+</p>
+<p align="center">
+  <em>Figure X: _____________</em>
+</p>
+
 
 **Part 3**
 
