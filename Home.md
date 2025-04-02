@@ -318,7 +318,7 @@ For the second part of the lab, we created an app that controlled our car. To do
 
 **Part 3**
 
-For part 3, we modified our app and the hardware of our circuit to include bluetooth controls. First, we added a HC-05 Bluetooth UART Module to our circuit. The diagram for the new circuit is shown in figure _____. Our altered build is shown in figure _____. Next, we took code from Dr. Jarro’s repository and modified it to _________. The modified code is shown below in Test Results. 
+For part 3, we began to modify our app and the hardware of our circuit to include bluetooth controls. We did not finish this part of the lab, but we did adjust our hardware and some of the code. First, we added a HC-05 Bluetooth UART Module to our circuit. The diagram for the new circuit is shown in figure _____. Our altered build is shown in figure _____. Next, we took code from Dr. Jarro’s repository and modified it to _________. The modified code is shown below in Test Results. 
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/bluetoothcircuit.png">
@@ -336,19 +336,19 @@ For part 3, we modified our app and the hardware of our circuit to include bluet
 
 **Part 1**
 
-To verify that our circuit from Lab 6 still worked, we input commands such as “f 2,” which would tell our motors to turn forward at medium speed. We had SOME ISSUES (BE MORE SPECIFIC LATER)  with our original code, so we ended up downloading Dr. Jarro’s code (located https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/RobotSerialRC_BLU_Complete.ino ). His code worked by inputting a direction followed by speed. For example, “f 250” would tell the motor to move forward at a speed of 250. The motor works by reading speeds from __________. 
+To verify that our circuit from Lab 6 still worked, we input commands such as “f 2,” which would tell our motors to turn forward at medium speed. We had issues with our original code, so we ended up downloading Dr. Jarro’s code (located at https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/RobotSerialRC_BLU_Complete.ino ). Our code _______His code worked by inputting a direction followed by speed. For example, “f 250” would tell the motor to move forward at a speed of 250. The motor works by reading speeds from __________. 
 
 
-We wanted to determine the minimum speed to move our car on its own. We first tried to do this with our own code by altering the variable that stored the slow speed. We started low (speed = 10), then gradually increased the value until we got our car to move on its own. Then our code began to have issues with _________. When we started testing speeds with Dr. Jarro’s code that was stored in his repository, we followed the same procedure, except we would input speeds directly into the serial monitor. We determined that the minimum speed to move our car without any human touch was approximately 76. This is different from our previous lab, whose minimum ______.
+We wanted to determine the minimum speed to move our car on its own. We first tried to do this with our own code by altering the variable that stored the slow speed. We started low (speed = 10), then gradually increased the value until we got our car to move on its own. Then our code began to have issues with _________. When we started testing speeds with Dr. Jarro’s code that was stored in his repository, we followed the same procedure, except we would input speeds directly into the serial monitor. We determined that the minimum speed to move our car without any human touch was approximately 76. This is different from our previous lab, whose minimum was 24.
 
 **Part 2**
 
-To test the app we developed with the MIT APP inventor, we would first download the app on an Android device. Then, we would input commands and observe the behavior of the circuit _____.
+To test the application that we developed with the MIT APP inventor, we would first download the app on an Android device. Then, we would input commands and observe the behavior of the circuit. For example, at one point during the lab, we wanted our circuit to move forward at a slow speed. We pressed forward and slow, then observed no movement. This led us to the realization that our current code was sending commands separately ("f" then "s") to Arduino IDE instead of in the correct notation ("f s"). When we found mistakes like this, we would adjust our code and repeat the testing process.
 
 
 **Part 3**
 
-We ran out of time to test the circuit that utilized a Bluetooth connection; however, if we were to test it, we would have first ________. Then, 
+We ran out of time to test the circuit that utilized a Bluetooth connection; however, if we were to test it, we would have had a very similar procedure as part 2. First, we would have an android device download our app. Then, we would use the buttons on our user interface to send commands to our circuit. We would then observe the behavior of our circuit to troubleshoot issues. The only thing that would differ is _______
 
 
 # Test Results
