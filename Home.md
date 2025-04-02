@@ -24,13 +24,13 @@ From our SparkFun Inventor’s kit:
 
 **Part 1**
 
-To begin the lab, we rebuilt our circuit from lab 6. The diagram for the circuit is shown in figure _____. What we built is shown in figure ____. We ran the code from ______ to control the circuit. The code is shown below figures _____ and _____.
+To begin the lab, we rebuilt our circuit from lab 6. The diagram for the circuit is shown in figure 1. What we built is shown in figure 2. We ran our code from lab 6 to control the circuit, but we ran into some problems. Our code was not communicating with the circuit like it did the week before. It would only travel forward, and it would only go one speed. Instead of wasting time troubleshooting, Dr. Jarro suggested we use the code he had stored in his repository. The code is shown below figures 1 and 2.
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/circuit1.jpg">
 </p>
 <p align="center">
-  <em>Figure X: Picture of Circuit ____</em>
+  <em>Figure 2: Picture of Circuit ________</em>
 
 ```cpp
 /*
@@ -294,7 +294,7 @@ void parseData() {      // split the data into its parts
 
 **Part 2**
 
-For the second part of the lab, we created an app that controlled our car. To do this, we used MIT App Inventor’s drag and drop coding website. Our strategy was to allow the user to first select the direction (forward, backward, right, or left), then select one of three speeds (slow, medium, or fast). These options were coded as buttons. Pictures of the code we developed is shown in figures ___ and ____. A picture of our user interface is shown in figure ___.
+For the second part of the lab, we created an app that controlled our car. To do this, we used MIT App Inventor’s drag and drop coding website. Our strategy was to allow the user to first select the direction (forward, backward, right, or left), then select one of three speeds (slow, medium, or fast). These options were coded as buttons. We ran into an issue where our commands were not being sent to the Serial Monitor correctly. We determined that it was sending commands separately ("f" and "s") instead of together ("f s"). To resolve this issue, we added a "send command" button. Pictures of the code we developed is shown in figures ___ and ____. A picture of our user interface is shown in figure ___.
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/App1.png">
