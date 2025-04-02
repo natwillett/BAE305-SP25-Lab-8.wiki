@@ -356,7 +356,7 @@ We wanted to determine the minimum speed to move our car on its own. We first tr
 
 **Part 2**
 
-To test the application that we developed with the MIT APP inventor, we would first download the app on an Android device. Then, we would connect the robot to the phone with a cord and input commands. Then we would observe the behavior of the circuit and make adjustments to the code. For example, at one point during the lab, we wanted our circuit to move forward at a slow speed. We pressed forward and slow, then observed no movement. This led us to the realization that our current code was sending commands separately ("f" then "s") to Arduino IDE instead of in the correct notation ("f s"). When we found mistakes like this, we would adjust our code and repeat the testing process until the robot behaved as expected. The robot worked correctly when you pressed a direction, then a speed, then _________
+To test the application that we developed with the MIT APP inventor, we would first download the app on an Android device. Then, we would connect the robot to the phone with a cord and input commands. Then we would observe the behavior of the circuit and make adjustments to the code. For example, at one point during the lab, we wanted our circuit to move forward at a slow speed. We pressed forward and slow, then observed no movement. This led us to the realization that our current code was sending commands separately ("f" then "s") to Arduino IDE instead of in the correct notation ("f s"). When we found mistakes like this, we would adjust our code and repeat the testing process until the robot behaved as expected. The robot worked correctly when it traveled the correct direction and speed from the user's input. It also needed _________
 
 
 **Part 3**
