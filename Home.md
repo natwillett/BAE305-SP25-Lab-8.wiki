@@ -324,7 +324,7 @@ For the second part of the lab, we created an app that controlled our car. To do
 
 **Part 3**
 
-For part 3, we began to modify our app and the hardware of our circuit to include Bluetooth controls. We did not finish this part of the lab, but we did adjust our hardware and some of the code. First, we added a HC-05 Bluetooth UART Module to our circuit using the diagram supplied by Dr. Jarro in the Lab 8 Manual. His diagram for the integration of Bluetooth control is shown in figure 6. This diagram does not show all the components in our final circuit, it only shows how to include the HC-05 Bluetooth UART Module. Our altered build is shown in figure 7. Next, we modified the code in the MIT App Inventor __________________.
+For part 3, we began to modify our app and the hardware of our circuit to include Bluetooth controls. We did not finish this part of the lab, but we did adjust our hardware and some of the code. First, we added a HC-05 Bluetooth UART Module to our circuit using the diagram supplied by Dr. Jarro in the Lab 8 Manual. His diagram for the integration of Bluetooth control is shown in figure 6. This diagram does not show all the components in our final circuit, it only shows how to include the HC-05 Bluetooth UART Module. Our altered build is shown in figure 7. Next, we modified the code in Arudino IDE to include Bluetooth connection. The modified code can be found under Part 3 in Test Results.
 
 
 <p align="center">
@@ -356,12 +356,12 @@ We wanted to determine the minimum speed to move our car on its own. We first tr
 
 **Part 2**
 
-To test the application that we developed with the MIT APP inventor, we would first download the app on an Android device. Then, we would input commands and observe the behavior of the circuit. For example, at one point during the lab, we wanted our circuit to move forward at a slow speed. We pressed forward and slow, then observed no movement. This led us to the realization that our current code was sending commands separately ("f" then "s") to Arduino IDE instead of in the correct notation ("f s"). When we found mistakes like this, we would adjust our code and repeat the testing process.
+To test the application that we developed with the MIT APP inventor, we would first download the app on an Android device. Then, we would connect the robot to the phone with a cord and input commands. Then we would observe the behavior of the circuit and make adjustments to the code. For example, at one point during the lab, we wanted our circuit to move forward at a slow speed. We pressed forward and slow, then observed no movement. This led us to the realization that our current code was sending commands separately ("f" then "s") to Arduino IDE instead of in the correct notation ("f s"). When we found mistakes like this, we would adjust our code and repeat the testing process until the robot behaved as expected. The robot worked correctly when you pressed a direction, then a speed, then _________
 
 
 **Part 3**
 
-We ran out of time to test the circuit that utilized a Bluetooth connection; however, if we were to test it, we would have had a very similar procedure as part 2. First, we would have an android device download our app. Then, we would use the buttons on our user interface to send commands to our circuit. We would then observe the behavior of our circuit to troubleshoot issues. The only thing that would differ is _______
+We ran out of time to test the circuit that utilized a Bluetooth connection; however, if we were to test it, we would have had a very similar procedure as part 2. First, we would have an android device download our app. Then, we would use the buttons on our user interface to send commands to our circuit. We would then observe the behavior of our circuit to troubleshoot issues. The only thing that would differ is that the phone would no longer have to be connected to the robot with a cord.
 
 
 # Test Results
