@@ -27,7 +27,7 @@ From our SparkFun Inventor’s kit:
 To begin the lab, we rebuilt our circuit from lab 6. The diagram for the circuit is shown in figure 1. What we built is shown in figure 2. We ran our code from lab 6 to control the circuit, but we ran into some problems. Our code was not communicating with the circuit like it did the week before. It would only travel forward, and it would only go one speed. Instead of wasting time troubleshooting, Dr. Jarro suggested we use the code he had stored in his repository. The code is shown below figures 1 and 2.
 
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/CircuitDiagram1.jpg">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/CircuitDiagram1.png">
 </p>
 <p align="center">
   <em>Figure 1: Picture of Circuit ________</em>
