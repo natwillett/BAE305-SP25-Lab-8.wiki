@@ -377,7 +377,7 @@ To test our completed app, we connected the battery pack to the arduino and the 
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-8/blob/main/Testing.jpg">
 </p>
 <p align="center">
-  <em>Figure X: Image of the Testing Process</em>
+  <em>Figure 8: Image of the Testing Process</em>
 </p>
 
 **Part 3**
